@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['car']
+
+roboflow:
+  workspace: phuc-nguyen-l3c4i
+  project: parking-monitoring
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/phuc-nguyen-l3c4i/parking-monitoring/dataset/1

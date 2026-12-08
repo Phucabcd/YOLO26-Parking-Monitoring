@@ -1,0 +1,19 @@
+# Output auto generated, run code to get new output
+parking_result.mp4
+runs/
+frames/
+spots_check_frame001.jpg
+
+*.zip
+
+#YOLO
+yolo26n.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
