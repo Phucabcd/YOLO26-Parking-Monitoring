@@ -1,5 +1,6 @@
 # Output auto generated, run code to get new output
 parking_result.mp4
+parking_result_2.mp4
 runs/
 frames/
 spots_check_frame001.jpg
@@ -16,4 +17,4 @@ __pycache__/
 venv/
 
 # macOS
-.DS_Store
+.DS_Storeparking_rois_gopro/
